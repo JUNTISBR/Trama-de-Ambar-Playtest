@@ -1,0 +1,35 @@
+name: Relato de teste
+description: Conte como foi sua Jornada ou informe um problema.
+body:
+  - type: markdown
+    attributes:
+      value: "Este relato é público. Evite dados pessoais, arquivos de salvamento e imagens com notificações."
+  - type: input
+    id: build
+    attributes:
+      label: Qual versão você testou?
+      placeholder: "Exemplo · 4.23.1, build 176"
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Assunto
+      options:
+        - Tutorial e menus
+        - Combate, cartas e dificuldade
+        - Travamento ou desempenho
+        - Download ou instalação
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: relato
+    attributes:
+      label: O que aconteceu?
+      description: Conte onde estava, o que fez e o que esperava. Se puder, indique como repetir.
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: Computador e resolução, se for um problema de desempenho
+      placeholder: Windows, placa de vídeo e resolução
